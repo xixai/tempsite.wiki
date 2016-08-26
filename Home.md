@@ -10,39 +10,24 @@ The format of unconference is designed for creativity, peer-to-peer learning and
 
 In the beginning, all the attendees gather together and during the introductory session will be guided through creating an agenda for the day. The important part is that all those gathered will have the opportunity to put conference sessions on the agenda.  No session will be voted off or ‘won’t happen’ for some other reason. All sessions are welcome. If there will be similar topics, sessions might be merged together. Unconference sessions place an emphasis on informal dialogue and conversation above pre-designed presentations. Although participants are allowed to bring slides and come with a presentation in mind, the goal is to move beyond a lecture format into a discussion. 
 
-###Elements of Unconference
+##Elements of Unconference  
 
 **Sessions**  
-“Sessions” are the workshops, talks and discussion groups that make up the conference. The order and room assignment for sessions is assigned through The Wall (explained below). Sessions are usually led by participants, although you can also open up the opportunity to lead to event staff as well.
+Sessions are the workshops, talks and discussion groups that make up the conference. The order and room assignment for sessions is assigned through The Wall (explained below). Sessions are usually led by participants, although you can also open up the opportunity to lead to event staff as well.
+
+**Session Leader***  
+Session leader is a person who convenes a session.
 
 **The Wall**  
 The Wall is the schedule for the unconference. The Wall is “built” on physical wall space using paper or index cards and is laid out in a tabular format. The columns on the table mark the rooms and spaces where sessions will be held and the rows mark the blocks of time during which sessions will occur. The structure for The Wall (which includes the headings for the room names and the outline of time blocks) is set up before attendees arrive for the event, but “building The Wall” -- that is, adding the sessions to the schedule structure -- is left for the attendees to contribute to. Specific time will be set aside after the introductory session to build the wall. During this period, attendees will submit the titles of their talks, along with the tagline and their names.
 
-Example of the Wall (courtesy of transparencycamp.org)
+_Example of the Wall (courtesy of transparencycamp.org)_
 ![](http://assets.transparencycamp.org.s3.amazonaws.com/1.0/images/tcamp_howto_2.jpeg)
 
-
-**Session Leader**  
-Session leader is a person who convenes a session.
-
-###Norms
-* Rule of two feet. You are free to come and go from sessions as you pleased. Don't be bound by politeness to stay in the session, instead, use your feet to find another one. If you find yourself not learning or contributing at any time it is your responsibility to use your two feet to take and find somewhere you are
-learning or contributing.
-
-* Participation means contributing and listening.  When you walk into a session, remember that you are a participant and not a member of the audience, so be sure to contribute your voice. Ask questions, raise ideas, be brave. If, however, you find that you are contributing a lot and the people around you are staying quiet, step back and give them space to speak. Listening is just as big a part of a conversation as speaking.
-
-* The importance of taking notes. Having a note taker at the start of your session will help folks outside the room (and the event) to benefit from your conversation and those in the room can keep track of the dialogue later. Wikis/shared text editors/quip/ dropbox paper are easy platforms for this kind of record-keeping. 
-
-* Get to know everyone. All attendees are highly encouraged to introduce themselves to each other.
-
-* Take responsibility for your own learning. If there are topics you are really interested in that don’t appear on the agenda at first, you need to put them on there.
-
-* Go with the flow. This event is intended to help you and all the other grantees find the time and space to talk with and learn from each other.
-
-##What to expect
+##What to expect  
   
-**Prior the event**
-We encourage attendees to get to know each other and plan activities for the event using the [Gitter chat room](https://gitter.im/openai/mlu16) Also, [we have created a doc](https://docs.google.com/spreadsheets/d/1z9LUiiZeWBwdcCXaBUeDErRC-POUJgkusa5zuOqizTA/edit?usp=sharing) to propose session ideas, so attendees can suggest topic ahead of time.
+**Prior the event**  
+We encourage attendees to get to know each other and plan activities for the event using the [Gitter chat room](https://gitter.im/openai/mlu16).  Also, [we have created a doc](https://docs.google.com/spreadsheets/d/1z9LUiiZeWBwdcCXaBUeDErRC-POUJgkusa5zuOqizTA/edit?usp=sharing) so attendees can suggest topic ahead of time.
 
 Although you’ll see suggestions for sessions and talking about ideas ahead of time this is not where the agenda gets created—that happens at the event itself.
 
@@ -80,7 +65,23 @@ You have a cool project, a demo, or just something to show and let people play w
 * Learn how to do X  
 If you’re inclined to teach, this can be simple and effective. Bring the equipment that you need, and have a plan that will let you teach five, ten, or 15 people how to do something all at the same time.  
 
-**Advice about leading a session**
+##Norms  
+
+* Rule of two feet. You are free to come and go from sessions as you pleased. Don't be bound by politeness to stay in the session, instead, use your feet to find another one. If you find yourself not learning or contributing at any time it is your responsibility to use your two feet to take and find somewhere you are
+learning or contributing.
+
+* Participation means contributing and listening.  When you walk into a session, remember that you are a participant and not a member of the audience, so be sure to contribute your voice. Ask questions, raise ideas, be brave. If, however, you find that you are contributing a lot and the people around you are staying quiet, step back and give them space to speak. Listening is just as big a part of a conversation as speaking.
+
+* The importance of taking notes. Having a note taker at the start of your session will help folks outside the room (and the event) to benefit from your conversation and those in the room can keep track of the dialogue later. Wikis/shared text editors/quip/ dropbox paper are easy platforms for this kind of record-keeping. 
+
+* Get to know everyone. All attendees are highly encouraged to introduce themselves to each other.
+
+* Take responsibility for your own learning. If there are topics you are really interested in that don’t appear on the agenda at first, you need to put them on there.
+
+* Go with the flow. This event is intended to help you and all the other grantees find the time and space to talk with and learn from each other.
+
+
+**\*Advice about leading a session**
 
 * If you convene a session, it is your responsibility to “hold the space” for your session. You hold the space by leading a discussion, by posting a “first question,” or by sharing information about your program. Be the shepherd – stay visible, be as involved as necessary, be a beacon of sanity that guides the group.
 
