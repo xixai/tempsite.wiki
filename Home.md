@@ -19,7 +19,7 @@ In the beginning, all the attendees gather together and during the introductory 
 The Wall is the schedule for the unconference. The Wall is “built” on physical wall space using paper or index cards and is laid out in a tabular format. The columns on the table mark the rooms and spaces where sessions will be held and the rows mark the blocks of time during which sessions will occur. The structure for The Wall (which includes the headings for the room names and the outline of time blocks) is set up before attendees arrive for the event, but “building The Wall” -- that is, adding the sessions to the schedule structure -- is left for the attendees to contribute to. Specific time will be set aside after the introductory session to build the wall. During this period, attendees will submit the titles of their talks, along with the tagline and their names.
 
 Example of the Wall (courtesy of transparencycamp.org)
-![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwims-eym97OAhUI0WMKHazLD1AQjRwIBw&url=%2Furl%3Fsa%3Di%26rct%3Dj%26q%3D%26esrc%3Ds%26source%3Dimages%26cd%3D%26cad%3Drja%26uact%3D8%26ved%3D0ahUKEwims-eym97OAhUI0WMKHazLD1AQjRwIBw%26url%3Dhttps%253A%252F%252Ftransparencycamp.org%252Fhow-to%252F%26psig%3DAFQjCNGbPU8ZAmWPUjvMkKqSxaqP8AtzQQ%26ust%3D1472271102183296&psig=AFQjCNGbPU8ZAmWPUjvMkKqSxaqP8AtzQQ&ust=1472271102183296)
+![](http://assets.transparencycamp.org.s3.amazonaws.com/1.0/images/tcamp_howto_2.jpeg)
 
 
 **Session Leader**  
